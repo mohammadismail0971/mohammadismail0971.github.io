@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Ismail Khan</title>
+<meta name="description" content="Muhammad Ismail Khan, mechanical engineer and PhD researcher at the University of Science and Technology Beijing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-500-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/files/barlow-latin-600-normal.woff2)}
+@font-face{font-family:Saira;font-weight:100 900;font-stretch:50% 125%;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/saira@5/files/saira-latin-wdth-normal.woff2)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17100e);--ink:light-dark(#1d1210,#f6ece8);--soft:light-dark(#5d4b46,#c3aea7);--line:light-dark(#dccfca,#46332d);--hot:light-dark(#d2371a,#b52d14);--text-hot:light-dark(#b92c11,#ff8a68);--mg:#ffc833;--steel:#2a1510}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,"Arial Black",Arial,sans-serif;font-stretch:112%;font-weight:650;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--mg);outline-offset:3px}
+.in{width:min(1240px,100% - max(10vw,32px));margin-inline:auto}
+section.in{padding-block:clamp(48px,7vw,92px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--hot);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:14px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-block:clamp(28px,5vw,60px) clamp(20px,3vw,36px)}
+h1{font-size:clamp(34px,5.6vw,52px)}
+.top p{font-size:clamp(18px,2vw,21px);line-height:1.45}
+.draw{display:block;width:100%;height:auto}
+.draw text{font:600 23px Barlow,Arial,sans-serif;fill:#fff}
+.draw .lead{stroke:#fff;stroke-width:2;fill:none}
+.flow{stroke-dasharray:26 40;animation:go 3s linear infinite}
+@keyframes go{to{stroke-dashoffset:-66}}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.draw{width:178%;margin-left:-74%}.draw text{font-size:27px}}
+</style>
+<header class="hero">
+  <nav class="in" aria-label="Sections"><a href="#research">Research</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+  <div class="in top">
+    <h1>Engr. Muhammad Ismail Khan</h1>
+    <p>Mechanical engineer and PhD researcher at the University of Science and Technology Beijing. I study how aluminium and magnesium deform together and bond when they are pressed into one tube.</p>
+  </div>
+  <svg class="draw" viewBox="0 0 1200 560" role="img" aria-label="Cutaway drawing of hot extrusion: a ram pushes a three-layer aluminium, magnesium and aluminium billet over a mandrel and through a die, and a thinner three-layer tube comes out">
+    <defs>
+      <linearGradient id="al" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fbf8f5"/><stop offset="1" stop-color="#cbc3bd"/></linearGradient>
+      <linearGradient id="tube" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d9d1cb"/><stop offset=".25" stop-color="#fffdfb"/><stop offset=".6" stop-color="#cfc6c0"/><stop offset="1" stop-color="#8d817b"/></linearGradient>
+      <linearGradient id="man" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5b3a31"/><stop offset=".35" stop-color="#8d6a5f"/><stop offset="1" stop-color="#341b15"/></linearGradient>
+    </defs>
+    <g transform="translate(0 20)">
+      <path d="M0 520H1200V560H0z" fill="#8f2009" opacity=".55"/>
+      <g fill="var(--steel)">
+        <path d="M0 26H620V90H0zM0 430H620V494H0z"/>
+        <path d="M620 26H800V165H760C705 165 680 90 620 90zM620 494H800V355H760C705 355 680 430 620 430z" fill="#43241b"/>
+      </g>
+      <path d="M0 26H800" stroke="#8d5a4b" stroke-width="3"/>
+      <path d="M0 210H1130V310H0z" fill="url(#man)"/>
+      <path d="M0 90H150V210H0zM0 310H150V430H0z" fill="#6d4437"/><path d="M144 90V210M144 310V430" stroke="#a77767" stroke-width="5"/>
+      <g fill="url(#al)">
+        <path d="M150 90H620C680 90 705 165 760 165H1000V182H760C705 182 680 135 620 135H150z"/>
+        <path d="M150 165H620C680 165 705 193 760 193H1000V210H150z"/>
+        <path d="M150 310H1000V327H760C705 327 680 355 620 355H150z"/>
+        <path d="M150 385H620C680 385 705 338 760 338H1000V355H760C705 355 680 430 620 430H150z"/>
+      </g>
+      <g fill="#ffc833">
+        <path d="M150 135H620C680 135 705 182 760 182H1000V193H760C705 193 680 165 620 165H150z"/>
+        <path d="M150 355H620C680 355 705 327 760 327H1000V338H760C705 338 680 385 620 385H150z"/>
+      </g>
+      <g class="flow" fill="none" stroke="#a83a1f" stroke-width="2.5">
+        <path d="M165 112H620C680 112 705 173 760 173H960"/><path d="M165 150H620C680 150 705 187 760 187H960"/><path d="M165 188H620C680 188 705 201 760 201H960"/>
+        <path d="M165 332H620C680 332 705 319 760 319H960"/><path d="M165 370H620C680 370 705 333 760 333H960"/><path d="M165 408H620C680 408 705 347 760 347H960"/>
+      </g>
+      <path d="M985 165H1130V355H985C1010 325 965 290 990 255 1010 225 965 195 985 165z" fill="url(#tube)"/>
+      <ellipse cx="1130" cy="260" rx="30" ry="95" fill="#f3eeea"/><ellipse cx="1130" cy="260" rx="25" ry="78" fill="#ffc833"/><ellipse cx="1130" cy="260" rx="21" ry="67" fill="#e6dfda"/><ellipse cx="1130" cy="260" rx="16" ry="50" fill="#43241b"/>
+      <text x="24" y="66">Container</text><text x="660" y="66">Die</text>
+      <text x="24" y="158">Ram</text><text x="200" y="268">Mandrel</text>
+      <path class="lead" d="M880 173V110H900M845 188V74H865M930 201L966 146H980"/>
+      <text x="908" y="117">Aluminium</text><text x="873" y="81">Magnesium</text><text x="988" y="153">Aluminium</text>
+      <text x="1160" y="408" text-anchor="end">Three-layer tube</text>
+    </g>
+  </svg>
+</header>
+
+<main>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;margin-top:28px}
+.two>div>p+p{margin-top:14px}
+.ask{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.ask li{padding:16px 0;border-bottom:1px solid var(--line);font-size:19px;line-height:1.4;font-weight:500}
+.lab{background:var(--mg);color:#241300}
+.steps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.steps svg{display:block;width:100%;max-width:190px;height:auto;margin-bottom:14px}
+.steps p{margin-top:6px;font-size:16px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="in" id="research">
+  <h2>Three layers, one tube</h2>
+  <div class="two">
+    <div>
+      <p>Aluminium resists corrosion and is easy to form. Magnesium is about a third lighter. A tube with magnesium between two aluminium layers can use both, but the metals flow differently when hot, and brittle compounds can grow where they meet.</p>
+      <p>My PhD follows the metal through the die. I model the whole process by finite elements in Abaqus and study the metal at a smaller scale in DEFORM. Laboratory tests come next, to check the models against real metal. My supervisor is Prof. Chaoyang Sun.</p>
+    </div>
+    <ul class="ask">
+      <li>How do the layers share the deformation inside the die?</li>
+      <li>What makes the two metals bond, and what weakens the bond?</li>
+      <li>How do temperature, friction and extrusion ratio change the thickness of each layer?</li>
+      <li>How well does the finished tube carry load?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="lab"><section class="in">
+  <h2>Earlier work: films from coconut shell</h2>
+  <p style="margin-top:16px">For my Master's at Xi'an Jiaotong University, supervised by Prof. Qunfeng Zeng, I combined activated carbon from coconut shell with MXene, a layered titanium carbide that conducts electricity.</p>
+  <ol class="steps">
+    <li><svg viewBox="0 0 190 120" aria-hidden="true"><path d="M20 50a75 62 0 0 0 150 0z" fill="#5a2d14"/><path d="M50 98a75 62 0 0 0 120-48h-28a62 60 0 0 1-92 48z" fill="#3b1a09"/><ellipse cx="95" cy="50" rx="75" ry="20" fill="#7a4522"/><ellipse cx="95" cy="50" rx="65" ry="15" fill="#fff8ea"/><ellipse cx="95" cy="53" rx="50" ry="10" fill="#e9dcc2"/></svg><h3>Coconut shell</h3><p>Plant waste, the source of the carbon.</p></li>
+    <li><svg viewBox="0 0 190 120" aria-hidden="true"><path d="M30 78l18-44 46-14 50 12 24 42-22 32-62 6-40-10z" fill="#241815"/><path d="M144 32l24 42-22 32-40 4 22-40z" fill="#120a08"/><g fill="#ffc833"><circle cx="66" cy="50" r="8"/><circle cx="96" cy="40" r="5"/><circle cx="90" cy="70" r="10"/><circle cx="60" cy="82" r="5"/><circle cx="122" cy="56" r="6"/><circle cx="116" cy="90" r="5"/></g></svg><h3>Activated carbon</h3><p>Full of fine pores, so it has a large surface.</p></li>
+    <li><svg viewBox="0 0 190 120" aria-hidden="true"><g stroke="#ffc833" stroke-width="2"><path d="M20 92l52-22h100l-52 22z" fill="#7d1d0a"/><path d="M20 70l52-22h100l-52 22z" fill="#a92b11"/><path d="M20 48l52-22h100l-52 22z" fill="#d2371a"/></g><g fill="#241815"><circle cx="62" cy="71" r="8"/><circle cx="104" cy="70" r="9"/><circle cx="82" cy="49" r="8"/><circle cx="128" cy="47" r="7"/></g></svg><h3>MXene mixed in</h3><p>A surfactant, CTAB, helps the sheets and particles spread evenly.</p></li>
+    <li><svg viewBox="0 0 190 120" aria-hidden="true"><path d="M16 78C50 16 92 112 174 42V66C92 136 50 40 16 102z" fill="#fff8ea"/><path d="M16 86C50 24 92 120 174 50V58C92 128 50 32 16 94z" fill="#241815"/></svg><h3>Flexible film</h3><p>Tested for strain sensing, energy storage and friction.</p></li>
+  </ol>
+</section></div>
+
+<style>
+.rows{margin:28px 0 0;padding:0;list-style:none;border-top:3px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.rows b{color:var(--text-hot);font-weight:600}
+.rows p{margin-top:5px;color:var(--soft)}
+@media(max-width:600px){.rows li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="in" id="papers">
+  <h2>Submitted papers</h2>
+  <ul class="rows">
+    <li><b>Under review</b><div><h3>Flexible strain sensing with MXene and activated carbon in PDMS</h3><p>How the electrical resistance of the film changes as it stretches, and a model that explains it.</p></div></li>
+    <li><b>Under review</b><div><h3>MXene and activated carbon electrodes for supercapacitors</h3><p>How the same family of materials stores and releases charge.</p></div></li>
+    <li><b>Submitted</b><div><h3>Friction of MXene and activated carbon films</h3><p>Friction measurements on films on plastic and inside silicone, with a contact simulation.</p></div></li>
+    <li><b>Submitted</b><div><h3>Hot extrusion of three-layer tubes</h3><p>First paper from the PhD, based on finite element simulation.</p></div></li>
+  </ul>
+</section>
+
+<style>
+.bg{background:var(--steel);color:#fbefea}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 64px;margin-top:30px}
+.time{list-style:none;margin:0;padding:0}
+.time li{position:relative;padding:0 0 30px 34px}
+.time li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--mg)}
+.time li:not(:last-child)::after{content:"";position:absolute;left:7px;top:26px;bottom:0;width:2px;background:#7b5145}
+.time p,.side p{margin-top:5px;color:#dcc5bd}
+.side h3+ul{margin:10px 0 30px;padding:0;list-style:none}
+.side li{padding:9px 0;border-top:1px solid #6a4539}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="bg"><section class="in" id="background">
+  <h2>Background</h2>
+  <div class="cols">
+    <ol class="time">
+      <li><h3>PhD, Mechanical Engineering</h3><p>University of Science and Technology Beijing. In progress.</p></li>
+      <li><h3>Master's, Mechanical Engineering</h3><p>Xi'an Jiaotong University, 2025. Thesis: Research on Fabrication and Properties of Biomass-Derived Activated Carbon and MXene Composites Based Flexible Electrode.</p></li>
+      <li><h3>Bachelor's, Mechanical Engineering</h3><p>University of Engineering and Technology, Peshawar, Pakistan.</p></li>
+      <li><h3>Engineering practice</h3><p>Maintenance engineering, HVAC inspection and an energy audit in Pakistan's steel industry.</p></li>
+    </ol>
+    <div class="side">
+      <h3>Scholarships and awards</h3>
+      <ul><li>Chinese Government Scholarship (CSC), first class</li><li>Silk Road Scholarship</li><li>Excellent Foreign Student Research Award</li></ul>
+      <h3>Methods</h3>
+      <ul><li>Finite element simulation: Abaqus, DEFORM</li><li>Materials: SEM, XRD, Raman, particle size, zeta potential</li><li>Electrical, electrochemical and friction testing</li></ul>
+      <h3>Mentoring</h3>
+      <p>Peer tutor for new international PhD students at USTB.</p>
+    </div>
+  </div>
+</section></div>
+</main>
+
+<style>
+footer{background:var(--hot);color:#fff}
+footer .in{padding-block:clamp(44px,6vw,76px) 28px}
+footer p{margin-top:14px;font-size:19px}
+footer small{display:block;margin-top:44px;font-size:15px}
+</style>
+<footer id="contact"><div class="in">
+  <h2>Contact</h2>
+  <p>I am glad to hear from researchers and engineers who work on metal extrusion and layered metals, or on MXene and biomass-derived carbon composites for flexible sensors, supercapacitors and low-friction films.</p>
+  <p><a href="mailto:mohammadismail0971@gmail.com" style="font-weight:600;font-size:clamp(18px,2.6vw,26px);overflow-wrap:anywhere">mohammadismail0971@gmail.com</a></p>
+  <p>Engr. Muhammad Ismail Khan (穆风辉)<br>University of Science and Technology Beijing<br>Beijing, China</p>
+  <small>© 2026 Muhammad Ismail Khan. The extrusion drawing is a schematic and is not to scale.</small>
+</div></footer>
+</body>
+</html>
