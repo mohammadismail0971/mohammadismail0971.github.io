@@ -30,6 +30,9 @@ section.in{padding-block:clamp(48px,7vw,92px)}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:14px}
 nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
 nav a:hover{text-decoration:underline}
+nav button{margin-left:auto;min-width:92px;min-height:44px;border:2px solid #fff;border-radius:6px;background:transparent;color:#fff;font:600 17px Barlow,"PingFang SC","Microsoft YaHei",Arial,sans-serif;cursor:pointer}
+nav button:hover{background:#fff;color:#a3240b}
+nav button:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
 .top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-block:clamp(28px,5vw,60px) clamp(20px,3vw,36px)}
 h1{font-size:clamp(34px,5.6vw,52px)}
 .me{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
@@ -47,7 +50,7 @@ h1{font-size:clamp(34px,5.6vw,52px)}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.draw{width:178%;margin-left:-74%}.draw text{font-size:27px}}
 </style>
 <header class="hero">
-  <nav class="in" aria-label="Sections"><a href="#research">Research</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a></nav>
+  <nav class="in" aria-label="Sections"><a href="#research">Research</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a><button id="lang" type="button">中文</button></nav>
   <div class="in top">
     <div class="me"><img width="240" height="240" alt="Portrait of Muhammad Ismail Khan" src="data:image/webp;base64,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"><h1>Engr. Muhammad Ismail Khan</h1></div>
     <p>Mechanical engineer and PhD researcher at the University of Science and Technology Beijing. I study how aluminium and magnesium deform together and bond when they are pressed into one tube.</p>
@@ -257,6 +260,72 @@ footer small{display:block;margin-top:44px;font-size:15px}
 </div></footer>
 <script>
 {
+// Chinese text. The page is written in English; the button swaps every sentence that is listed here.
+const D={
+"Research":"研究","Papers":"论文","Background":"背景","Calculator":"计算器","Contact":"联系",
+"Engr. Muhammad Ismail Khan":"穆风辉 Muhammad Ismail Khan",
+"Mechanical engineer and PhD researcher at the University of Science and Technology Beijing. I study how aluminium and magnesium deform together and bond when they are pressed into one tube.":"机械工程师，北京科技大学博士研究生。我研究铝和镁在挤压成一根复合管时如何协同变形并实现结合。",
+"Container":"挤压筒","Die":"挤压模","Ram":"挤压杆","Mandrel":"芯棒","Aluminium":"铝","Magnesium":"镁","Three-layer tube":"三层复合管","Play":"播放","Pause":"暂停",
+"Three layers, one tube":"三层金属，一根管",
+"Aluminium resists corrosion and is easy to form. Magnesium is about a third lighter. A tube with magnesium between two aluminium layers can use both, but the metals flow differently when hot, and brittle compounds can grow where they meet.":"铝耐腐蚀、易成形，镁比铝轻约三分之一。把镁夹在两层铝之间制成管材，可以兼顾两者的优点。但两种金属在高温下的流动行为不同，界面处还可能生成脆性化合物。",
+"My PhD follows the metal through the die. I model the whole process by finite elements in Abaqus and study the metal at a smaller scale in DEFORM. Laboratory tests come next, to check the models against real metal. My supervisor is Prof. Chaoyang Sun.":"我的博士课题关注金属流经模具的全过程。我用 Abaqus 对整个挤压过程进行有限元模拟，并用 DEFORM 在更小的尺度上研究金属的变化。下一步将开展实验，用真实材料检验模型。我的导师是孙朝阳教授。",
+"How do the layers share the deformation inside the die?":"各层金属在模具内如何分担变形？",
+"What makes the two metals bond, and what weakens the bond?":"两种金属靠什么结合，又是什么削弱了结合？",
+"How do temperature, friction and extrusion ratio change the thickness of each layer?":"温度、摩擦和挤压比如何改变各层厚度？",
+"How well does the finished tube carry load?":"成品管材的承载能力如何？",
+"Earlier work: films from coconut shell":"硕士工作：来自椰壳的薄膜",
+"For my Master's at Xi'an Jiaotong University, supervised by Prof. Qunfeng Zeng, I combined activated carbon from coconut shell with MXene, a layered titanium carbide that conducts electricity.":"硕士期间，我在西安交通大学师从 Qunfeng Zeng 教授，将椰壳活性炭与 MXene（一种导电的层状碳化钛）复合。",
+"Coconut shell":"椰壳","Plant waste, the source of the carbon.":"植物废弃物，碳的来源。",
+"Activated carbon":"活性炭","Full of fine pores, so it has a large surface.":"布满微孔，比表面积大。",
+"MXene mixed in":"加入 MXene","A surfactant, CTAB, helps the sheets and particles spread evenly.":"表面活性剂 CTAB 帮助片层和颗粒均匀分散。",
+"Flexible film":"柔性薄膜","Tested for strain sensing, energy storage and friction.":"测试了应变传感、储能和摩擦性能。",
+"Submitted papers":"已投稿论文","Under review":"审稿中","Submitted":"已投稿",
+"Flexible strain sensing with MXene and activated carbon in PDMS":"PDMS 封装的 MXene/活性炭柔性应变传感",
+"How the electrical resistance of the film changes as it stretches, and a model that explains it.":"薄膜拉伸时电阻如何变化，以及解释这一变化的模型。",
+"MXene and activated carbon electrodes for supercapacitors":"用于超级电容器的 MXene/活性炭电极",
+"How the same family of materials stores and releases charge.":"同一类材料如何储存和释放电荷。",
+"Friction of MXene and activated carbon films":"MXene/活性炭薄膜的摩擦性能",
+"Friction measurements on films on plastic and inside silicone, with a contact simulation.":"塑料基底上和硅橡胶封装内薄膜的摩擦测试，并结合接触模拟。",
+"Hot extrusion of three-layer tubes":"三层复合管热挤压",
+"First paper from the PhD, based on finite element simulation.":"博士阶段的第一篇论文，基于有限元模拟。",
+"PhD, Mechanical Engineering":"机械工程博士","University of Science and Technology Beijing. In progress.":"北京科技大学，在读。",
+"Master's, Mechanical Engineering":"机械工程硕士",
+"Xi'an Jiaotong University, 2025. Thesis: Research on Fabrication and Properties of Biomass-Derived Activated Carbon and MXene Composites Based Flexible Electrode.":"西安交通大学，2025 年。论文题目（译）：基于生物质活性炭与 MXene 复合材料的柔性电极制备及性能研究。",
+"Bachelor's, Mechanical Engineering":"机械工程学士","University of Engineering and Technology, Peshawar, Pakistan.":"巴基斯坦白沙瓦工程技术大学。",
+"Engineering practice":"工程实践","Maintenance engineering, HVAC inspection and an energy audit in Pakistan's steel industry.":"设备维护、暖通空调检查，以及巴基斯坦钢铁企业的能源审计。",
+"Scholarships and awards":"奖学金与奖项","Chinese Government Scholarship (CSC), first class":"中国政府奖学金（CSC），一等","Silk Road Scholarship":"丝绸之路奖学金","Excellent Foreign Student Research Award":"优秀留学生科研奖",
+"Methods":"研究方法","Finite element simulation: Abaqus, DEFORM":"有限元模拟：Abaqus、DEFORM","Materials: SEM, XRD, Raman, particle size, zeta potential":"材料表征：SEM、XRD、拉曼、粒径、Zeta 电位","Electrical, electrochemical and friction testing":"电学、电化学与摩擦测试",
+"Mentoring":"学生辅导","Peer tutor for new international PhD students at USTB.":"北京科技大学引航学长，帮助新入学的国际博士生。",
+"Try it: three-layer tube calculator":"试一试：三层复合管计算器",
+"Enter the size of a billet and the tube you want. The numbers shown are only an example. The mandrel is taken to be as wide as the bore.":"输入坯料尺寸和目标管材尺寸。显示的数字仅为示例。芯棒直径取为与内孔直径相同。",
+"Bore diameter, mm":"内孔直径，mm","Inner aluminium layer, mm":"内层铝厚度，mm","Magnesium layer, mm":"镁层厚度，mm","Outer aluminium layer, mm":"外层铝厚度，mm","Tube outside diameter, mm":"管材外径，mm","Ram speed, mm/s":"挤压杆速度，mm/s",
+"Extrusion ratio":"挤压比","True strain, ln(ratio)":"真应变，ln（挤压比）","Tube exit speed":"管材出口速度","Inner aluminium in the tube":"管材内层铝厚度","Magnesium in the tube":"管材镁层厚度","Outer aluminium in the tube":"管材外层铝厚度",
+"This assumes that the metal keeps its volume and that every layer is reduced by the same ratio. Real layers do not share the deformation equally, and that difference is what I study.":"计算假设金属体积不变，且各层按相同比例减薄。实际上各层并不均匀分担变形，这种差异正是我的研究内容。",
+"Fill in every box. Layers must be thicker than 0.":"请填写所有数值，各层厚度必须大于 0。","The tube must be wider than the bore.":"管材外径必须大于内孔直径。","The tube must be narrower than the billet, which is # mm wide.":"管材外径必须小于坯料外径（# mm）。",
+"Write to me":"给我写信",
+"I am glad to hear from researchers and engineers who work on metal extrusion and layered metals, or on MXene and biomass-derived carbon composites for flexible sensors, supercapacitors and low-friction films.":"欢迎从事金属挤压、层状金属，或 MXene 与生物质碳复合材料（柔性传感器、超级电容器、低摩擦薄膜）研究的科研人员和工程师与我联系。",
+"Engr. Muhammad Ismail Khan (穆风辉)":"穆风辉（Muhammad Ismail Khan）","University of Science and Technology Beijing":"北京科技大学","Beijing, China":"中国北京",
+"Your name":"您的姓名","What is it about?":"主题","Question about my research":"关于研究的问题","Working together":"科研合作","Sharing a paper":"分享论文","Study in China as a foreign student":"来华留学","Something else":"其他",
+"Link or DOI of a paper (optional)":"论文链接或 DOI（可选）","Message":"留言","Open in my email app":"用邮箱应用打开","Open in Gmail":"用 Gmail 打开","Copy message":"复制内容",
+"Your email opens with the message filled in, and you press send there. To share a PDF, attach it to that email.":"系统会打开您的邮箱并自动填好内容，请在邮箱中点击发送。如需分享 PDF，请作为附件添加。",
+"Copied. Paste it into any email and send it to #.":"已复制。请粘贴到邮件中，发送至 #。","Copying did not work here. Please write to #.":"无法复制，请直接发邮件至 #。",
+"Dear Muhammad Ismail Khan,":"穆风辉，您好：","Paper: ":"论文：","# from #":"#（来自 #）",
+"© 2026 Muhammad Ismail Khan. The extrusion drawing is a schematic and is not to scale.":"© 2026 Muhammad Ismail Khan。挤压示意图未按比例绘制。"
+};
+let zh=/^zh/i.test(navigator.language||'');
+try{const s=localStorage.getItem('lang'); if(s)zh=s==='zh'}catch{}
+const asked=new URLSearchParams(location.search).get('lang'); if(asked)zh=asked==='zh';
+const T=(s,...v)=>{let i=0; return (zh&&D[s]||s).replace(/#/g,()=>v[i++])};
+const texts=[], walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(walk.nextNode()){const n=walk.currentNode, k=n.nodeValue.trim(); if(D[k]&&!/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))texts.push([n,k])}
+const translate=()=>{
+  document.documentElement.lang=zh?'zh-CN':'en';
+  document.title=zh?'穆风辉 Muhammad Ismail Khan':'Muhammad Ismail Khan';
+  for(const [n,k] of texts)n.nodeValue=n.nodeValue.replace(n.nodeValue.trim(),()=>zh?D[k]:k);
+  const b=document.getElementById('lang'); b.textContent=zh?'English':'中文'; b.lang=zh?'en':'zh-CN';
+};
+translate();
+
 // Extrusion drawing: the tube grows about four times faster than the ram moves, as the volume of metal stays the same.
 const $=i=>document.getElementById(i), OUT=175, IN=OUT*(95*95-50*50)/(170*170-50*50), START=100;
 const path=[[START,0,0]];
@@ -284,7 +353,7 @@ const step=now=>{
   if(spent>LONG+HOLD)spent=0;
   draw(Math.min(1,spent/LONG)); requestAnimationFrame(step);
 };
-const label=()=>{$('play').textContent=on?'Pause':'Play'};
+const label=()=>{$('play').textContent=T(on?'Pause':'Play')};
 $('play').addEventListener('click',()=>{on=!on; before=0; if(on&&spent>=LONG)spent=0; label(); if(on)requestAnimationFrame(step)});
 label(); draw(1); if(!on)spent=LONG; else requestAnimationFrame(step);
 
@@ -294,7 +363,7 @@ const calc=()=>{
   const b=val('c-b')/2, t=['c-1','c-2','c-3'].map(val), o=val('c-o')/2, v=val('c-v');
   const radii=[b]; t.forEach(x=>radii.push(radii[radii.length-1]+x));
   const R=radii[3], ok=[b,o,v,...t].every(x=>x>=0)&&t.every(x=>x>0);
-  const why=!ok?'Fill in every box. Layers must be thicker than 0.':o<=b?'The tube must be wider than the bore.':o>=R?'The tube must be narrower than the billet, which is '+(2*R).toFixed(1)+' mm wide.':'';
+  const why=!ok?T('Fill in every box. Layers must be thicker than 0.'):o<=b?T('The tube must be wider than the bore.'):o>=R?T('The tube must be narrower than the billet, which is # mm wide.',(2*R).toFixed(1)):'';
   $('warn').textContent=why;
   const q=why?null:(R*R-b*b)/(o*o-b*b);
   show('o-r',q,' : 1'); show('o-e',q&&Math.log(q),''); show('o-v',q&&q*v,' mm/s');
@@ -307,7 +376,7 @@ document.querySelectorAll('.fields input').forEach(e=>e.addEventListener('input'
 const TO='mohammadismail0971@gmail.com';
 const mail=()=>{
   const n=$('m-name').value.trim(), l=$('m-link').value.trim(), topic=$('m-topic').value;
-  return {s:topic+(n?' from '+n:''), b:'Dear Muhammad Ismail Khan,\r\n\r\n'+$('m-text').value.trim()+(l?'\r\n\r\nPaper: '+l:'')+(n?'\r\n\r\n'+n:'')};
+  return {s:n?T('# from #',topic,n):topic, b:T('Dear Muhammad Ismail Khan,')+'\r\n\r\n'+$('m-text').value.trim()+(l?'\r\n\r\n'+T('Paper: ')+l:'')+(n?'\r\n\r\n'+n:'')};
 };
 const links=()=>{
   const {s,b}=mail(), e=encodeURIComponent;
@@ -317,8 +386,13 @@ const links=()=>{
 $('msg').addEventListener('input',links); $('msg').addEventListener('submit',e=>e.preventDefault()); links();
 $('s-copy').addEventListener('click',async()=>{
   const {s,b}=mail();
-  try{await navigator.clipboard.writeText('To: '+TO+'\r\nSubject: '+s+'\r\n\r\n'+b); $('m-info').textContent='Copied. Paste it into any email and send it to '+TO+'.'}
-  catch{$('m-info').textContent='Copying did not work here. Please write to '+TO+'.'}
+  try{await navigator.clipboard.writeText('To: '+TO+'\r\nSubject: '+s+'\r\n\r\n'+b); $('m-info').textContent=T('Copied. Paste it into any email and send it to #.',TO)}
+  catch{$('m-info').textContent=T('Copying did not work here. Please write to #.',TO)}
+});
+$('lang').addEventListener('click',()=>{
+  zh=!zh; try{localStorage.setItem('lang',zh?'zh':'en')}catch{}
+  translate(); label(); calc(); links();
+  $('m-info').textContent=T('Your email opens with the message filled in, and you press send there. To share a PDF, attach it to that email.');
 });
 }
 </script>
