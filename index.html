@@ -36,8 +36,10 @@ h1{font-size:clamp(34px,5.6vw,52px)}
 .draw{display:block;width:100%;height:auto}
 .draw text{font:600 23px Barlow,Arial,sans-serif;fill:#fff}
 .draw .lead{stroke:#fff;stroke-width:2;fill:none}
-.flow{stroke-dasharray:26 40;animation:go 3s linear infinite}
-@keyframes go{to{stroke-dashoffset:-66}}
+.pic{position:relative}
+.pic button{position:absolute;right:max(5vw,16px);bottom:14px;min-width:92px;min-height:44px;border:2px solid #fff;border-radius:6px;background:var(--steel);color:#fff;font:600 17px Barlow,Arial,sans-serif;cursor:pointer}
+.pic button:hover{background:#5b3a31}
+.pic button:focus-visible{outline:3px solid var(--mg);outline-offset:2px}
 @media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.draw{width:178%;margin-left:-74%}.draw text{font-size:27px}}
 </style>
 <header class="hero">
@@ -46,11 +48,12 @@ h1{font-size:clamp(34px,5.6vw,52px)}
     <h1>Engr. Muhammad Ismail Khan</h1>
     <p>Mechanical engineer and PhD researcher at the University of Science and Technology Beijing. I study how aluminium and magnesium deform together and bond when they are pressed into one tube.</p>
   </div>
-  <svg class="draw" viewBox="0 0 1200 560" role="img" aria-label="Cutaway drawing of hot extrusion: a ram pushes a three-layer aluminium, magnesium and aluminium billet over a mandrel and through a die, and a thinner three-layer tube comes out">
+  <div class="pic"><svg class="draw" viewBox="0 0 1200 560" role="img" aria-label="Cutaway drawing of hot extrusion: a ram pushes a three-layer aluminium, magnesium and aluminium billet over a mandrel and through a die, and a thinner three-layer tube comes out">
     <defs>
       <linearGradient id="al" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fbf8f5"/><stop offset="1" stop-color="#cbc3bd"/></linearGradient>
       <linearGradient id="tube" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d9d1cb"/><stop offset=".25" stop-color="#fffdfb"/><stop offset=".6" stop-color="#cfc6c0"/><stop offset="1" stop-color="#8d817b"/></linearGradient>
       <linearGradient id="man" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5b3a31"/><stop offset=".35" stop-color="#8d6a5f"/><stop offset="1" stop-color="#341b15"/></linearGradient>
+      <clipPath id="cut"><rect id="cutr" x="0" y="0" width="1000" height="560"/></clipPath>
     </defs>
     <g transform="translate(0 20)">
       <path d="M0 520H1200V560H0z" fill="#8f2009" opacity=".55"/>
@@ -59,31 +62,30 @@ h1{font-size:clamp(34px,5.6vw,52px)}
         <path d="M620 26H800V165H760C705 165 680 90 620 90zM620 494H800V355H760C705 355 680 430 620 430z" fill="#43241b"/>
       </g>
       <path d="M0 26H800" stroke="#8d5a4b" stroke-width="3"/>
+      <g clip-path="url(#cut)">
       <path d="M0 210H1130V310H0z" fill="url(#man)"/>
-      <path d="M0 90H150V210H0zM0 310H150V430H0z" fill="#6d4437"/><path d="M144 90V210M144 310V430" stroke="#a77767" stroke-width="5"/>
       <g fill="url(#al)">
-        <path d="M150 90H620C680 90 705 165 760 165H1000V182H760C705 182 680 135 620 135H150z"/>
-        <path d="M150 165H620C680 165 705 193 760 193H1000V210H150z"/>
-        <path d="M150 310H1000V327H760C705 327 680 355 620 355H150z"/>
-        <path d="M150 385H620C680 385 705 338 760 338H1000V355H760C705 355 680 430 620 430H150z"/>
+        <path d="M100 90H620C680 90 705 165 760 165H1000V182H760C705 182 680 135 620 135H100z"/>
+        <path d="M100 165H620C680 165 705 193 760 193H1000V210H100z"/>
+        <path d="M100 310H1000V327H760C705 327 680 355 620 355H100z"/>
+        <path d="M100 385H620C680 385 705 338 760 338H1000V355H760C705 355 680 430 620 430H100z"/>
       </g>
       <g fill="#ffc833">
-        <path d="M150 135H620C680 135 705 182 760 182H1000V193H760C705 193 680 165 620 165H150z"/>
-        <path d="M150 355H620C680 355 705 327 760 327H1000V338H760C705 338 680 385 620 385H150z"/>
+        <path d="M100 135H620C680 135 705 182 760 182H1000V193H760C705 193 680 165 620 165H100z"/>
+        <path d="M100 355H620C680 355 705 327 760 327H1000V338H760C705 338 680 385 620 385H100z"/>
       </g>
-      <g class="flow" fill="none" stroke="#a83a1f" stroke-width="2.5">
-        <path d="M165 112H620C680 112 705 173 760 173H960"/><path d="M165 150H620C680 150 705 187 760 187H960"/><path d="M165 188H620C680 188 705 201 760 201H960"/>
-        <path d="M165 332H620C680 332 705 319 760 319H960"/><path d="M165 370H620C680 370 705 333 760 333H960"/><path d="M165 408H620C680 408 705 347 760 347H960"/>
+      <g id="dots" fill="#a83a1f"></g>
       </g>
-      <path d="M985 165H1130V355H985C1010 325 965 290 990 255 1010 225 965 195 985 165z" fill="url(#tube)"/>
-      <ellipse cx="1130" cy="260" rx="30" ry="95" fill="#f3eeea"/><ellipse cx="1130" cy="260" rx="25" ry="78" fill="#ffc833"/><ellipse cx="1130" cy="260" rx="21" ry="67" fill="#e6dfda"/><ellipse cx="1130" cy="260" rx="16" ry="50" fill="#43241b"/>
+      <g id="ram"><path d="M-60 90H150V210H-60zM-60 310H150V430H-60z" fill="#6d4437"/><path d="M147 90V210M147 310V430" stroke="#a77767" stroke-width="6"/></g>
+      <g id="end"><path d="M985 165H1130V355H985C1010 325 965 290 990 255 1010 225 965 195 985 165z" fill="url(#tube)"/>
+      <ellipse cx="1130" cy="260" rx="30" ry="95" fill="#f3eeea"/><ellipse cx="1130" cy="260" rx="25" ry="78" fill="#ffc833"/><ellipse cx="1130" cy="260" rx="21" ry="67" fill="#e6dfda"/><ellipse cx="1130" cy="260" rx="16" ry="50" fill="#43241b"/></g>
       <text x="24" y="66">Container</text><text x="660" y="66">Die</text>
       <text x="24" y="158">Ram</text><text x="200" y="268">Mandrel</text>
-      <path class="lead" d="M880 173V110H900M845 188V74H865M930 201L966 146H980"/>
-      <text x="908" y="117">Aluminium</text><text x="873" y="81">Magnesium</text><text x="988" y="153">Aluminium</text>
+      <g id="tags"><path class="lead" d="M880 173V110H900M845 188V74H865M930 201L966 146H980"/>
+      <text x="908" y="117">Aluminium</text><text x="873" y="81">Magnesium</text><text x="988" y="153">Aluminium</text></g>
       <text x="1160" y="408" text-anchor="end">Three-layer tube</text>
     </g>
-  </svg>
+  </svg><button id="play" type="button">Pause</button></div>
 </header>
 
 <main>
@@ -188,5 +190,39 @@ footer small{display:block;margin-top:44px;font-size:15px}
   <p>Engr. Muhammad Ismail Khan (穆风辉)<br>University of Science and Technology Beijing<br>Beijing, China</p>
   <small>© 2026 Muhammad Ismail Khan. The extrusion drawing is a schematic and is not to scale.</small>
 </div></footer>
+<script>
+{
+// Extrusion drawing: the tube grows about four times faster than the ram moves, as the volume of metal stays the same.
+const $=i=>document.getElementById(i), OUT=175, IN=OUT*(95*95-50*50)/(170*170-50*50), START=100;
+const path=[[START,0,0]];
+let time=0, last=START;
+const add=(x,w)=>{const r=170-75*w; time+=(x-last)*(r*r-2500)/26400; last=x; path.push([x,w,time])};
+add(620,0);
+for(let i=1;i<=40;i++){const t=i/40,s=1-t; add(620*s*s*s+2040*s*s*t+2115*s*t*t+760*t*t*t, 3*t*t*s+t*t*t)}
+add(1000,1);
+const at=m=>{let i=1; while(i<path.length-1&&path[i][2]<m)i++; const a=path[i-1],b=path[i],k=(m-a[2])/(b[2]-a[2]); return [a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k]};
+const lines=[[112,173],[150,187],[188,201],[332,319],[370,333],[408,347]], GAP=IN;
+const draw=p=>{
+  const back=1-p; let s='';
+  for(let m=GAP*p;m<time;m+=GAP){const [x,w]=at(m); for(const [a,b] of lines)s+='<circle cx="'+x.toFixed(1)+'" cy="'+(a+(b-a)*w).toFixed(1)+'" r="4"/>'}
+  $('dots').innerHTML=s;
+  $('ram').setAttribute('transform','translate('+(-IN*back)+' 0)');
+  $('end').setAttribute('transform','translate('+(-OUT*back)+' 0)');
+  $('cutr').setAttribute('width',1000-OUT*back);
+  $('tags').setAttribute('opacity',Math.max(0,Math.min(1,(p-.8)/.15)));
+};
+let on=!matchMedia('(prefers-reduced-motion:reduce)').matches, spent=0, before=0;
+const LONG=7000, HOLD=2500;
+const step=now=>{
+  if(!on)return;
+  spent+=before?Math.min(now-before,100):0; before=now;
+  if(spent>LONG+HOLD)spent=0;
+  draw(Math.min(1,spent/LONG)); requestAnimationFrame(step);
+};
+const label=()=>{$('play').textContent=on?'Pause':'Play'};
+$('play').addEventListener('click',()=>{on=!on; before=0; if(on&&spent>=LONG)spent=0; label(); if(on)requestAnimationFrame(step)});
+label(); draw(1); if(!on)spent=LONG; else requestAnimationFrame(step);
+}
+</script>
 </body>
 </html>
